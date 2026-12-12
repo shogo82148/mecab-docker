@@ -27,7 +27,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
 
-      - uses: shogo82148/actions-commit-and-create-pr@v1.1.4
+      - uses: shogo82148/actions-commit-and-create-pr@v1.2.0
         with:
           github-token: ${{ steps.generate.outputs.token }}
           commit-message: bump MeCab v${{ steps.update.outputs.latest-version }}
